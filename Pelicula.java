@@ -25,7 +25,7 @@ public class Pelicula
     public String getTitulo()
     {
         // TODO: devolver el titulo de la pelicula
-        return "";
+        return titulo;
     }
 
     /**
@@ -34,7 +34,7 @@ public class Pelicula
     public int getSala()
     {
         // TODO: devolver la sala de la pelicula
-        return 0;
+        return sala;
     }
 
     /**
@@ -43,7 +43,7 @@ public class Pelicula
     public int getDuracionMinutos()
     {
         // TODO: devolver la duracion en minutos
-        return 0;
+        return duracionMinutos;
     }
 
     /**
@@ -52,7 +52,7 @@ public class Pelicula
     public double getPrecioEntrada()
     {
         // TODO: devolver el precio de la entrada
-        return 0.0;
+        return precioEntrada;
     }
 
     /**
