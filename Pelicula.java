@@ -7,7 +7,7 @@ public class Pelicula
     private int sala;
     private int duracionMinutos;
     private double precioEntrada;
-    private static final double diaDelEspectador = 1.5;
+    private final double diaDelEspectador = 1.5;
 
     /**
      * Crea una nueva pelicula con todos sus datos iniciales.
