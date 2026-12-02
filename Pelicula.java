@@ -70,5 +70,6 @@ public class Pelicula
     public void subirPrecio(double incremento)
     {
         // TODO: sumar incremento al precio de la entrada
+        precioEntrada = precioEntrada + incremento;
     }
 }
