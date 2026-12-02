@@ -61,6 +61,7 @@ public class Pelicula
     public void imprimirCartel()
     {
         // TODO: mostrar por pantalla el cartel de la pelicula
+        System.out.println("Película: " + titulo + " | Sala: " + sala + " | Duración: " + duracionMinutos + " min" + " | Precio: " + precioEntrada + " euros"); 
     }
 
     /**
