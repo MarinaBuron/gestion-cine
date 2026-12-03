@@ -7,7 +7,7 @@ public class Pelicula
     private int sala;
     private int duracionMinutos;
     private double precioEntrada;
-    private final double diaDelEspectador = 1.5;
+    private final double DIA_DEL_ESPECTADOR = 1.5;
 
     /**
      * Crea una nueva pelicula con todos sus datos iniciales.
@@ -62,7 +62,7 @@ public class Pelicula
     public void imprimirCartel()
     {
         // TODO: mostrar por pantalla el cartel de la pelicula
-        System.out.println("Película: " + titulo + " | Sala: " + sala + " | Duración: " + duracionMinutos + " min" + " | Precio: " + precioEntrada + " euros" + " | Día del espectador: " + (precioEntrada - diaDelEspectador)); 
+        System.out.println("Película: " + titulo + " | Sala: " + sala + " | Duración: " + duracionMinutos + " min" + " | Precio: " + precioEntrada + " euros" + " | Día del espectador: " + (precioEntrada - DIA_DEL_ESPECTADOR)); 
     }
 
     /**
